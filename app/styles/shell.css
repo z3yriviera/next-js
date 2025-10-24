@@ -1,0 +1,87 @@
+.app-wrapper {
+  min-height: 100vh;
+  background: var(--bg-app);
+  color: var(--text-main);
+}
+
+.app-sider {
+  background: var(--bg-sidebar) !important;
+  color: var(--text-main);
+  padding-top: 16px;
+  font-weight: 600;
+  font-size: 16px;
+  border-right: var(--border-soft);
+}
+
+.app-logo {
+  color: var(--text-strong);
+  padding: 0 16px 16px 16px;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.app-header {
+  background: var(--bg-header) !important;
+  border-bottom: var(--border-soft);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  color: var(--text-main);
+}
+
+.app-content-outer {
+  margin: 16px;
+}
+
+.app-content-inner {
+  background: var(--bg-card);
+  min-height: calc(100vh - 112px);
+  border-radius: var(--radius-xl);
+  padding: 24px;
+  box-shadow: var(--shadow-card);
+  border: var(--border-soft);
+  color: var(--text-main);
+}
+
+/* Menü pastel stili */
+.app-menu.ant-menu-light {
+  background: transparent !important;
+  border-right: none !important;
+  color: var(--text-main);
+  font-weight: 500;
+}
+.app-menu.ant-menu-light .ant-menu-item-selected {
+  background: var(--bg-sidebar-active) !important;
+  border-radius: var(--radius-lg);
+  color: var(--text-strong) !important;
+}
+.app-menu.ant-menu-light .ant-menu-item:hover {
+  background: var(--bg-sidebar-active) !important;
+  color: var(--text-strong) !important;
+}
+
+/* Kart ve yazılar */
+.ant-card {
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-card) !important;
+  border: var(--border-soft) !important;
+}
+.ant-typography,
+.ant-statistic-title,
+.ant-card-head-title {
+  color: var(--text-main) !important;
+}
+
+/* Pastel buton */
+.ant-btn-primary {
+  background: var(--accent-main) !important;
+  border-color: var(--accent-main) !important;
+  color: #1f2937 !important;
+  font-weight: 500;
+}
+.ant-btn-primary:hover {
+  background: var(--accent-hover) !important;
+  border-color: var(--accent-hover) !important;
+  color: #111827 !important;
+}

@@ -1,0 +1,20 @@
+:root {
+  --bg-app:        #fdfcff;  
+  --bg-card:       #ffffff;
+  --bg-header:     #fff7fa;
+  --bg-sidebar:    #fde2e4;
+  --bg-sidebar-active: #fad2e1;
+
+  --text-main:     #4b5563;
+  --text-dim:      #6b7280;
+  --text-strong:   #374151;
+
+  --accent-main:   #a5b4fc;
+  --accent-hover:  #818cf8;
+
+  --radius-lg:     12px;
+  --radius-xl:     20px;
+
+  --shadow-card:   0 12px 24px rgba(0,0,0,0.04);
+  --border-soft:   1px solid rgba(0,0,0,0.06);
+}
